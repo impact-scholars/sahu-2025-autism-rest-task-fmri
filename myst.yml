@@ -1,0 +1,54 @@
+version: 1
+
+# Converted from Zenodo record 15126444 (https://zenodo.org/records/15126444).
+project:
+  id: isp-sahu-2025-autism-rest-task-fmri
+  title: "Social Cognition in Autism: Predicting Task-Based Neural Activity from Resting State Connectivity"
+  doi: 10.5281/zenodo.15126444
+  date: 2025-04-02
+  authors:
+  - name:
+      given: "Aakanksha"
+      family: "Sahu"
+    orcid: 0000-0002-1829-0419
+    affiliations:
+    - "University of British Columbia"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Vasundhara"
+      family: "Shukla"
+    orcid: 0000-0002-7518-2609
+    affiliations:
+    - "All India Institute of Medical Sciences, New Delhi, India"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Leyan"
+      family: "Xie"
+    affiliations:
+    - "The Chinese University of Hong Kong"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Yiwen"
+      family: "Wang"
+    affiliations:
+    - "Sino-French Engineer School Beihang University Beijing, China"
+    # roles: from the CRediT sheet
+  keywords:
+  - "fMRI"
+  - "Activity Flow Mapping"
+  - "predictive modeling"
+  github: https://github.com/impact-scholars/sahu-2025-autism-rest-task-fmri
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://www.youtube.com/watch?v=uUZPMEKpj6E
+  - file: "ISP2025-SocialCognitionInAutism-Code.ipynb"
+    title: Code
+  options:
+    youtube: https://www.youtube.com/watch?v=uUZPMEKpj6E
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
