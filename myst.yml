@@ -1,52 +1,58 @@
 version: 1
 
-# Converted from Zenodo record 15126444 (https://zenodo.org/records/15126444).
+# Converted from Zenodo record 15126444 (https://zenodo.org/records/15126444): manuscript PDF
+# (with its supplementary material), the same document as Word, public summary, CRediT sheet,
+# figure and code notebook.
 project:
   id: isp-sahu-2025-autism-rest-task-fmri
-  title: "Social Cognition in Autism: Predicting Task-Based Neural Activity from Resting State Connectivity"
+  title: "Social Cognition in Autism: Predicting Task-Based Neural Activity From Resting State Connectivity"
   doi: 10.5281/zenodo.15126444
   date: 2025-04-02
   authors:
-  - name:
-      given: "Aakanksha"
-      family: "Sahu"
+  - name: Aakanksha Sahu
     orcid: 0000-0002-1829-0419
     affiliations:
-    - "University of British Columbia"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Vasundhara"
-      family: "Shukla"
+    - Department of Psychology, University of British Columbia, Vancouver, Canada
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Vasundhara Shukla
     orcid: 0000-0002-7518-2609
     affiliations:
-    - "All India Institute of Medical Sciences, New Delhi, India"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Leyan"
-      family: "Xie"
+    - Department of Psychiatry, All India Institute of Medical Sciences, New Delhi, India
+    roles: [Conceptualization, Formal analysis, Investigation, Methodology, Project administration, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Leyan Xie
     affiliations:
-    - "The Chinese University of Hong Kong"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Yiwen"
-      family: "Wang"
+    - Brain and Mind Institute, The Chinese University of Hong Kong, Shatin, Hong Kong SAR, China
+    roles: [Conceptualization, Formal analysis, Investigation, Methodology, Project administration, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Yiwen Wang
     affiliations:
-    - "Sino-French Engineer School Beihang University Beijing, China"
-    # roles: from the CRediT sheet
+    - Sino-French Engineer School, Beihang University, Beijing, China
+    roles: [Data curation, Software, Visualization]
   keywords:
-  - "fMRI"
-  - "Activity Flow Mapping"
-  - "predictive modeling"
+  - Theory of Mind
+  - fMRI
+  - Activity Flow Mapping
+  - Predictive Modeling
   github: https://github.com/impact-scholars/sahu-2025-autism-rest-task-fmri
   bibliography:
   - bib.bib
   toc:
   - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
   downloads:
   - title: Seminar Presentation
     url: https://www.youtube.com/watch?v=uUZPMEKpj6E
-  - file: "ISP2025-SocialCognitionInAutism-Code.ipynb"
+  - file: code/ISP2025-SocialCognitionInAutism-Code.ipynb
     title: Code
+  - file: ISP2025-SocialCognitionInAutism-SummaryPublic.pdf
+    title: Summary for the general public (with illustration)
   options:
     youtube: https://www.youtube.com/watch?v=uUZPMEKpj6E
     oaktree-sapling:
