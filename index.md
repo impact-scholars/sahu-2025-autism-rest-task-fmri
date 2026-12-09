@@ -19,6 +19,10 @@ acknowledgements: |
   We extend our gratitude to the Impact Scholars Program for providing us with the support and the opportunity that made this work possible. To our mentor— Dr Raul Rodriguez Cruces, your unwavering support, thoughtful insights, and encouragement have been instrumental in shaping this journey.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126444>.
+:::
+
 # Introduction
 
 Social cognition (SC)—the ability to understand and predict others' thoughts and emotions—relies on a network of regions, including the medial prefrontal cortex (mPFC), anterior insula, amygdala, Superior Temporal Sulcus (STS), Temporoparietal Junction (TPJ), and Anterior Cingulate Cortex (ACC) [@blakemore2008; @carrington2009]. In Autism Spectrum Disorder (ASD), disrupted connectivity within this social brain network contributes to hallmark social deficits, such as altered Default Mode Network (DMN) connectivity and atypical posterior STS (pSTS) activity during mental state attribution tasks [@hong2019; @kassraianfard2016].
